@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #d1f2eb, #f0fdfa);
+  font-family: 'Quicksand', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.tasbih-container {
+  background-color: #ffffffcc;
+  backdrop-filter: blur(8px);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  border: 1px solid #b2dfdb;
+}
+
+h1 {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #388e3c;
+}
+
+#counter {
+  font-size: 90px;
+  color: #2e7d32;
+  margin-bottom: 30px;
+  transition: transform 0.15s ease;
+}
+
+#counter.clicked {
+  transform: scale(1.1);
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background-color: #81c784;
+  color: #fff;
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+  background-color: #66bb6a;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.hint {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #666;
+}
